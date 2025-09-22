@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping List</title>
+    <style>
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .controls {
+            display: flex;
+            gap: 10px;
+
+        }
+        #item-input {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .button:hover {
+            background-color: #0056b3;
+        }
+        #clear-completed {
+            background-color: #dc3545;
+        }
+        #clear-completed:hover {
+            background-color: #a71d2a;
+        }
+        #shopping-list {
+            list-style: none;
+            margin-bottom: 20px;
+            padding-left: 0;
+        }
+        #shopping-list li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        #shopping-list li.completed {
+            text-decoration: line-through;
+            color: #999;
+        }
+        #stats {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Shopping List</h1>
+        <div class="controls">
+            <input type="text" id="item-input" placeholder="Enter a new item">
+            <button id="add-btn">Add Item</button>
+            <button id="clear-all">Clear All</button>
+            <button id="clear-completed">Clear Completed</button>
+        </div>
+
+        <ul id="shopping-list">
+        </ul>
+        <div id="stats">
+            <span>Total: <span id="total-count">0</span></span>
+            <span>Completed: <span id="completed-count">0</span></span>
+            <span>Remaining: <span id="remaining-count">0</span></span>
+        </div>
+    </div>
+    <script src="shopping_list.js"></script>
+</body>
+</html>
